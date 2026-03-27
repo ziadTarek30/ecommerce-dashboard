@@ -1,0 +1,17 @@
+<header class="admin-header">
+  <div style="display: flex; align-items: center; gap: var(--spacing-lg);">
+    <div style="font-family: var(--font-display); font-size: var(--font-size-xl); font-weight: 700; background: linear-gradient(135deg, var(--color-accent-cyan), var(--color-accent-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+      URBAN THREADS
+    </div>
+    <span style="padding: var(--spacing-xs) var(--spacing-sm); background: rgba(0, 240, 255, 0.2); color: var(--color-accent-cyan); border-radius: var(--radius-sm); font-size: var(--font-size-xs); font-weight: 700;">ADMIN</span>
+  </div>
+  
+  <div style="display: flex; align-items: center; gap: var(--spacing-lg);">
+    <button class="btn btn--ghost btn--small" (click)="viewStore()">
+      👁️ View Store
+    </button>
+    <button class="btn btn--outline btn--small" (click)="logout()">
+      Logout
+    </button>
+  </div>
+</header>
